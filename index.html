@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+    <meta charset="UTF-8"> <!--Grants access to special characthers-->
+    <title>Reconhecimento Meteorológico</title> 
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css"> <!--To use the weather-code icons-->
+    <link rel="stylesheet" href="style.css"> <!--Access to the CSS-->
+</head>
+<body>
+    <main>
+        <section id="page1" style="display: block;"> <!--Tis is the firt page-->
+            <h1>Reconhecimento Meteorológico</h1>
+            <p>Insira o país e a cidade para consultar a meteorologia atual.</p>
+
+            <div class="selectors-container"> <!--This is the div where the datalist's to select de country/city are-->
+                <div>
+                    <label for="countries-write">País</label> <!--Country Label/input(to be able to write)/datalist(to be able to select)-->
+                    <input list="countries-list" id="countries-write" placeholder="Escreva o país">
+                    <datalist id="countries-list"></datalist>
+                </div>
+
+                <div> 
+                    <label for="cities-write">Cidade</label> <!--City Label/input(to be able to write)/datalist(to be able to select)-->
+                    <input list="cities-list" id="cities-write" placeholder="Escreva a cidade">
+                    <datalist id="cities-list"></datalist>
+                </div>
+
+                <!--This is clicked to search and get de desired information-->
+                <button id="select-location-button">Ver meteorologia</button>
+            </div> <!--This is the end of the  datalist's div-->
+
+            <!--Where the table is stored | Initialy doesn't show but after "select-location-butt0n" is cliked is appears-->
+            <div id="weather-table-container" class="section-spacing" style="display: none;"> 
+                <i id="weather-code-icon" class="wi wi-day-sunny"></i> <!--This is the icon-->
+                <span id="weather-code-text">-</span> <!--This is the text under the icon-->
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Informação</th>
+                            <th>Valor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Cidade</td>
+                            <td id="weather-city">-</td>
+                        </tr>
+                        <tr>
+                            <td>País</td>
+                            <td id="weather-country">-</td>
+                        </tr>
+                        <tr>
+                            <td>Latitude</td>
+                            <td id="weather-latitude">-</td>
+                        </tr>
+                        <tr>
+                            <td>Longitude</td>
+                            <td id="weather-longitude">-</td>
+                        </tr>
+                        <tr>
+                            <td>Dia / Tempo</td>
+                            <td id="weather-day-time">-</td>
+                        </tr>
+                        <tr>
+                            <td>Timezone</td>
+                            <td id="weather-timezone">-</td>
+                        </tr>
+                        <tr>
+                            <td>Temperatura</td>
+                            <td id="weather-temperature">-</td>
+                        </tr>
+                        <tr>
+                            <td>Humidade relativa</td>
+                            <td id="weather-humidity">-</td>
+                        </tr>
+                        <tr>
+                            <td>Temperatura aparente</td>
+                            <td id="weather-apparent">-</td>
+                        </tr>
+                        <tr>
+                            <td>Precipitação</td>
+                            <td id="weather-precipitation">-</td>
+                        </tr>
+                        <tr>
+                            <td>Nebulosidade</td>
+                            <td id="weather-cloudiness">-</td>
+                        </tr>
+                        <tr>
+                            <td>Velocidade do vento</td>
+                            <td id="weather-wind-speed">-</td>
+                        </tr>
+                        <tr>
+                            <td>Direção do vento</td>
+                            <td id="weather-wind-direction">-</td>
+                        </tr>
+                    </tbody>
+                </table> <!--end of the table-->
+                <!--Its the button to clean the research so that one can do another-->
+                <!--you don't have to click this button to do another research you jast need to manualy clean the countries box and select another country-->
+                <button id="another_sel_button">Limpar seleção</button>
+            </div> <!--Here the div for the table ends-->
+
+            <div class="section-spacing">
+                <button id="page1_to_page2">Informações do autor</button>
+            </div>
+        </section>
+
+        <section id="page2" style="display: none;"> <!--Second page-->
+            <h2>Informações sobre o autor</h2>
+            <p>Dados pessoais apresentados de forma simples.</p>
+
+            <div class="author-boxes"> <!--About my name-->
+                <div class="author-box">
+                    <span>Nome</span>
+                    <strong>Francisco Figueira Gomes Gamito</strong>
+                </div>
+
+                <div class="author-box"> <!--About what I study-->
+                    <span>Curso</span>
+                    <strong>Engenharia Física</strong>
+                </div>
+
+                <div class="author-box"> <!--About what I do-->
+                    <span>Hobbies</span>
+                    <strong>Capoeira, musculação e ouvir Rock/Metal</strong>
+                </div>
+
+                <div class="author-box"> <!--An extra-->
+                    <span>My Last Project</span>
+                    <strong>https://github.com/FranciscoGamito/CNN_Numpy</strong>
+                </div>
+            </div>
+
+            <button id="page2_to_page1">Voltar</button> <!--Button to return to page 1-->
+        </section>
+    </main>
+
+    <script src="script.js" type="module"></script> <!--Identifies the script.js as a module, so that it can import-->
+</body>
+</html>

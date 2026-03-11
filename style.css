@@ -1,0 +1,227 @@
+:root {
+    --bg-color: #f4f7fb;
+    --card-color: #ffffff;
+    --text-color: #1f2937;
+    --muted-color: #6b7280;
+    --border-color: #dbe3ec;
+    --primary-color: #3b82f6;
+    --primary-hover: #2563eb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+    padding: 40px 20px;
+}
+
+h1, h2, h3 {
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+p {
+    color: var(--muted-color);
+    text-align: center;
+    margin-bottom: 18px;
+    font-size: 1rem;
+}
+
+main,
+.container,
+.page {
+    width: 100%;
+}
+
+#page1,
+#page2 {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* To put the selectors in their places */
+.selectors-container,
+.input-container,
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 30px auto;
+}
+
+label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--text-color);
+    text-align: center;
+    display: block;
+}
+
+input,
+select,
+button {
+    font: inherit;
+}
+
+input[list],
+select {
+    width: 100%;
+    max-width: 340px;
+    padding: 12px 14px;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: #fff;
+    color: var(--text-color);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    display: block;
+    margin: 0 auto;
+}
+
+input[list]:focus,
+select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* To aply in buttons */
+button {
+    padding: 12px 18px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+    display: block;
+    margin: 10px auto 0 auto;
+}
+
+button:hover {
+    background-color: var(--primary-hover);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* To aply to the Table */
+table {
+    width: 100%;
+    max-width: 760px;
+    margin: 30px auto 15px auto;
+    border-collapse: collapse;
+    background-color: var(--card-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+th,
+td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 0.97rem;
+    border-bottom: 1px solid #eef2f7;
+}
+
+th {
+    background-color: #eef4fb;
+    font-weight: 600;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* To aply to the icon */
+#weather-code-icon {
+    display: block;
+    text-align: center;
+    font-size: 3rem;
+    margin: 18px auto 8px auto;
+}
+
+#weather-code-text {
+    display: block;
+    text-align: center;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+/* This is to aply to the boxes with the info about the autor */
+.author-boxes {
+    max-width: 520px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.author-box {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 18px 20px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.author-box span {
+    display: block;
+    font-size: 0.92rem;
+    color: var(--muted-color);
+    margin-bottom: 6px;
+}
+
+.author-box strong {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+/* General spacing */
+.section-spacing {
+    margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    input[list],
+    select,
+    button {
+        max-width: 100%;
+    }
+
+    th,
+    td {
+        font-size: 0.92rem;
+        padding: 12px;
+    }
+}
